@@ -4,10 +4,20 @@
 
 Clearbid is operated by Eye To Ad Media, Denver, Colorado. Phone 1-800-481-8638.
 
+## Key facts (as of December 2026)
+
+- How much do movers cost in Denver: a typical full-service local move is about $820.20; medians run $669.37 (1-bedroom apartment), $804.86 (2-bedroom apartment), $1,013.36 (3-bedroom apartment), $722.36 (2-bedroom house), $1,020.91 (3-bedroom house), $1,216.08 (4-bedroom house), $1,237.02 (5-bedroom house) (HireAHelper, The Cost of Moving in Denver, updated December 7, 2026: https://www.hireahelper.com/advice/the-cost-of-moving-in-denver/).
+- Denver movers per hour: $169.31 for two movers with a truck; $136.45 for two movers labor-only, two-mover two-hour minimum (same source).
+- Colorado estimate rule (4 CCR 723-6-6608): written estimate at least 24 hours before the move; a permitted mover may not charge more than 110 percent of it without an amendment signed by both sides (https://www.law.cornell.edu/regulations/colorado/4-CCR-723-6-6608).
+- Peak season: 45 percent of moves happen May to August, June busiest (HireAHelper peak season page). Cheapest and priciest months are less than 4 percent apart nationally; the last three days of a month run about 16 percent busier than mid-month (Lugg, updated November 11, 2026).
+- Complaints: Colorado logged more than 300 complaints about moving companies in a year; the most common issue was unknowingly hiring a broker (Denver7, May 26, 2026).
+- USPS change of address: $1.25 identity-check fee online; can be filed up to 90 days ahead (USPS FAQ).
+- Denver County typical rent $1,700 a month in Q3 2026; concessions worth about $180 a month (Denverite, December 14, 2026, citing the Apartment Association of Metro Denver).
+
 ## Pages
 
 - [Home](https://bestmoversdenver.com/): How to find the best Denver mover for your move: six things to compare, a side-by-side worksheet, warning signs to catch early, and free quotes to line up.
-- [Moving cost estimator](https://bestmoversdenver.com/moving-cost-estimator/): Free Denver full-service moving cost estimator: scope in; HireAHelper Denver median (December 2026), billed hours, planning crew, truck space and cost drivers out, plus a check of written quotes against Colorado's 110 percent ceiling.
+- [How much do movers cost in Denver? (cost estimator)](https://bestmoversdenver.com/moving-cost-estimator/): Denver mover costs by home size and per hour, plus a free full-service moving cost estimator: scope in; HireAHelper Denver median (December 2026), billed hours, planning crew, truck space and cost drivers out, plus a check of written quotes against Colorado's 110 percent ceiling.
 - [Reviews and BBB](https://bestmoversdenver.com/bbb-grades/): What a BBB letter grade measures and leaves out, how accreditation differs from it, and how to read moving company reviews without being fooled.
 - [Deposits and payment](https://bestmoversdenver.com/deposits-and-payment/): When money changes hands on a Denver move, what Colorado says about payment methods and withheld delivery, and how to pay a mover in a way that protects you.
 - [FAQ](https://bestmoversdenver.com/faq/): Answers on comparing Denver moving companies: quotes, estimates, the 110 percent rule, permits, deposits, valuation, reviews and how Clearbid works.
@@ -19,6 +29,8 @@ Clearbid is operated by Eye To Ad Media, Denver, Colorado. Phone 1-800-481-8638.
 - [Which mover fits](https://bestmoversdenver.com/movers-for-your-move-type/): Full-service movers, labor-only crews, interstate carriers and brokers, specialty handlers and senior move managers: who fits which move, and what to compare.
 - [Permits and insurance](https://bestmoversdenver.com/permits-and-insurance/): Check a Colorado mover's PUC permit, understand the insurance minimums in the state rules, and learn why valuation, not insurance, decides what you get back.
 - [Phone questions](https://bestmoversdenver.com/phone-questions/): Twelve questions to ask a Denver moving company on the first call, why each matters, and what a strong answer sounds like compared with a weak or evasive one.
+- [Cheap movers in Denver](https://bestmoversdenver.com/cheap-movers-denver/): Nine legitimate ways to lower a Denver moving quote (date, load, packing, crew size, labor-only, minimums) and what a low quote can leave out, compared at Colorado's 110 percent ceiling.
+- [Moving budget worksheet](https://bestmoversdenver.com/moving-budget-worksheet/): Interactive whole-move budget: movers at Colorado's 110 percent ceiling (optional HireAHelper Denver median by home size), truck, supplies, deposits, utility hookups, USPS fee, tips and a buffer; printable.
 - [Privacy Policy](https://bestmoversdenver.com/privacy/): How Clearbid collects, uses and protects the details you send with a moving request, and how to have them deleted.
 - [Worksheet](https://bestmoversdenver.com/quote-comparison-worksheet/): A line-by-line worksheet for comparing three Denver moving quotes: identity, price, services, coverage and payment rows, with what to write in each one.
 - [Red flags](https://bestmoversdenver.com/red-flags/): A timeline of moving company warning signs from first search to final bill, with the Colorado rule or federal guidance behind each and what to do next.
