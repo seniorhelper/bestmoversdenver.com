@@ -10,7 +10,9 @@ Clearbid is operated by Eye To Ad Media, Denver, Colorado. Phone 1-800-481-8638.
 - Denver movers per hour: $169.31 for two movers with a truck; $136.45 for two movers labor-only, two-mover two-hour minimum (same source).
 - Colorado estimate rule (4 CCR 723-6-6608): written estimate at least 24 hours before the move; a permitted mover may not charge more than 110 percent of it without an amendment signed by both sides (https://www.law.cornell.edu/regulations/colorado/4-CCR-723-6-6608).
 - Peak season: 45 percent of moves happen May to August, June busiest (HireAHelper peak season page). Cheapest and priciest months are less than 4 percent apart nationally; the last three days of a month run about 16 percent busier than mid-month (Lugg, updated November 11, 2026).
-- Complaints: Colorado logged more than 300 complaints about moving companies in a year; the most common issue was unknowingly hiring a broker (Denver7, May 26, 2026).
+- Complaints: more than 300 Coloradans reported bad experiences with movers to BBB in the past year; unknowingly hiring a broker was one of the most common issues (Denver7, May 26, 2026).
+- Federal household goods complaints (FMCSA national database, mostly interstate): 9,011 in 2021, 8,602 in 2022, 6,418 in 2023; hostage complaints peaked at 3,122 in 2022 (Operation Protect Your Move 2024 report).
+- Military benchmark: 21 percent of domestic military shipments had a damage or loss claim in fiscal year 2018 (DODIG-2020-046). Not a rate for private moves.
 - USPS change of address: $1.25 identity-check fee online; can be filed up to 90 days ahead (USPS FAQ).
 - Denver County typical rent $1,700 a month in Q3 2026; concessions worth about $180 a month (Denverite, December 14, 2026, citing the Apartment Association of Metro Denver).
 
@@ -36,3 +38,7 @@ Clearbid is operated by Eye To Ad Media, Denver, Colorado. Phone 1-800-481-8638.
 - [Red flags](https://bestmoversdenver.com/red-flags/): A timeline of moving company warning signs from first search to final bill, with the Colorado rule or federal guidance behind each and what to do next.
 - [Terms of Use](https://bestmoversdenver.com/terms/): The terms for using Clearbid, a free mover matching service, including consent to be contacted.
 - [Good estimates](https://bestmoversdenver.com/what-a-good-estimate-includes/): The parts of a solid Colorado moving estimate: the total and its basis, assumptions, exclusions and coverage, plus what to ask when a part is missing.
+- [Price tracker](https://bestmoversdenver.com/denver-moving-price-tracker/): Average moving costs in Denver from four named publishers, side by side, with dates, crew sizes and method limits. Use them to sanity check a written quote.
+- [Complaints by the numbers](https://bestmoversdenver.com/moving-complaints-by-the-numbers/): Official counts of complaints against movers: federal hostage reports by year, military damage claims, Colorado figures, and what each number leaves out.
+- [AI and video estimates](https://bestmoversdenver.com/ai-and-video-moving-estimates/): Phone scans, video calls and AI moving estimates: when they count as a survey, whether the price is binding, and how to turn a scan into a firm number.
+- [Choose a careful crew](https://bestmoversdenver.com/how-to-choose-a-careful-crew/): Questions that show whether a Denver moving crew will be careful: who shows up, how they protect furniture, how damage is handled, and your rights in a dispute.
